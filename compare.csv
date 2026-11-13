@@ -1,0 +1,21 @@
+row,item,mean_published,mean_generated,mean_diff,sd_published,sd_generated,sd_diff
+1,"Repeated, disturbing, and unwanted memories of the stressful experience.",2.65,2.6464405117819743,3.56e-03,1.48,1.478618342232764,1.38e-03
+2,"Repeated, disturbing dreams of the stressful experience.",3.15,3.1455680991172583,4.43e-03,1.30,1.2991585642167236,8.41e-04
+3,Suddenly feeling or acting as if the stressful experience were actually happening again.,2.81,2.8082901282149315,1.71e-03,0.96,0.9614793622529318,-1.48e-03
+4,Feeling very upset when something reminded you of the stressful experience.,2.63,2.6346495489906907,-4.65e-03,1.28,1.2805291762864555,-5.29e-04
+5,"Having strong physical reactions when something reminded you of the stressful experience (e.g., heart pounding).",2.27,2.270964398016714,-9.64e-04,0.62,0.6182744258689332,1.73e-03
+6,"Avoiding memories, thoughts, or feelings related to the stressful experience.",2.94,2.9376823391999682,2.32e-03,1.14,1.139921021327524,7.90e-05
+7,"Avoiding external reminders of the stressful experience (e.g., people, places, conversations).",2.31,2.3127616337880776,-2.76e-03,0.64,0.6433532874090464,-3.35e-03
+8,Trouble remembering important parts of the stressful experience.,3.68,3.675319002346239,4.68e-03,1.44,1.444668917049584,-4.67e-03
+9,"Having strong negative beliefs about yourself, other people, or the world (e.g., “I am bad,” “No one can be trusted”).",3.89,3.8909882815030876,-9.88e-04,1.02,1.0218483217500718,-1.85e-03
+10,Blaming yourself or someone else for the stressful experience or what happened after it.,2.15,2.150324556477333,-3.25e-04,0.91,0.9146619399905236,-4.66e-03
+11,"Having strong negative feelings such as fear, horror, anger, guilt, or shame.",3.38,3.3751751142479938,4.82e-03,0.76,0.764555612104627,-4.56e-03
+12,Loss of interest in activities that you used to enjoy.,2.59,2.5866847592587137,3.32e-03,1.27,1.2742336894342166,-4.23e-03
+13,Feeling distant or cut off from other people.,2.70,2.704133683281797,-4.13e-03,0.96,0.9561503322165485,3.85e-03
+14,"Trouble experiencing positive feelings (e.g., being unable to feel happiness).",3.78,3.776789914877983,3.21e-03,1.07,1.0684339488686485,1.57e-03
+15,"Irritable behavior, angry outbursts, or acting aggressively.",1.21,1.213108174593661,-3.11e-03,0.52,0.5187898004363551,1.21e-03
+16,Taking too many risks or doing things that could cause you harm.,1.26,1.2613878991046221,-1.39e-03,1.12,1.117635497075877,2.36e-03
+17,Being “super alert” or watchful or on guard.,1.06,1.060655192320977,-6.55e-04,1.11,1.1120957227224215,-2.10e-03
+18,Feeling jumpy or easily startled.,3.50,3.497859536643814,2.14e-03,1.12,1.116933996874757,3.07e-03
+19,Having difficulty concentrating.,3.33,3.3344702528495516,-4.47e-03,1.44,1.4437480785146242,-3.75e-03
+20,Trouble falling or staying asleep.,3.61,3.6100364447404574,-3.64e-05,1.18,1.1818202991034834,-1.82e-03

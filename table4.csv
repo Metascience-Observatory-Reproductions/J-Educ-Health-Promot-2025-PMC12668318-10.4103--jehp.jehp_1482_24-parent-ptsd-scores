@@ -1,0 +1,41 @@
+row,variable,group,Mean (±SD) of PLC-5*,mean,SD,t value or f value**,P***
+1,Gender of parent,Male,35.12 (±14.58),35.12,14.58,t=2.10,0.037
+2,Gender of parent,Female,40.32 (±13.45),40.32,13.45,,
+3,Marital status,Married (with partner and with child),36.45 (±14.29),36.45,14.29,f=3.25,0.023
+4,Marital status,Widowed/Separated,43.89 (±16.02),43.89,16.02,,
+5,Parental level of education,Bachelor or Postgraduate,34.76 (±13.88),34.76,13.88,f=5.10,0.007
+6,Parental level of education,Diploma,38.64 (±14.22),38.64,14.22,,
+7,Parental level of education,High school and less,42.31 (±15.43),42.31,15.43,,
+8,Employment status of the parent,Full-time,37.25 (±14.37),37.25,14.37,f=2.87,0.041
+9,Employment status of the parent,Part-time,39.68 (±14.72),39.68,14.72,,
+10,Employment status of the parent,Unemployed,45.03 (±16.23),45.03,16.23,,
+11,Financial status of the parent,Good,33.50 (±12.95),33.50,12.95,f=4.52,0.012
+12,Financial status of the parent,Average,38.74 (±14.89),38.74,14.89,,
+13,Financial status of the parent,Bad,46.80 (±17.31),46.80,17.31,,
+14,Cost of treatment,Your own expenses,41.10 (±16.14),41.10,16.14,f=3.73,0.025
+15,Cost of treatment,Other,35.25 (±13.89),35.25,13.89,,
+16,Other child with ASD,No,37.56 (±14.63),37.56,14.63,t=1.88,0.061
+17,Other child with ASD,Yes,43.22 (±15.71),43.22,15.71,,
+18,Gender of child,Male,39.92 (±14.51),39.92,14.51,t=2.00,0.046
+19,Gender of child,Female,35.87 (±13.95),35.87,13.95,,
+20,Severity of the diagnosis,Mild,33.25 (±12.83),33.25,12.83,f=6.21,0.003
+21,Severity of the diagnosis,Moderate,40.14 (±15.24),40.14,15.24,,
+22,Severity of the diagnosis,Sever,45.78 (±16.59),45.78,16.59,,
+23,Primary caregiver,Father,36.15 (±14.03),36.15,14.03,f=3.00,0.030
+24,Primary caregiver,Mother,38.94 (±14.60),38.94,14.60,,
+25,Primary caregiver,Both,40.56 (±15.28),40.56,15.28,,
+26,Primary caregiver,Other,45.12 (±16.75),45.12,16.75,,
+27,Information resources,Medical team,34.75 (±13.62),34.75,13.62,f=4.85,0.009
+28,Information resources,Other people,38.27 (±14.72),38.27,14.72,,
+29,Information resources,Internet,40.42 (±15.33),40.42,15.33,,
+30,Information resources,All the above,42.50 (±16.11),42.50,16.11,,
+31,Parent’s age,>33 years,36.98 (±14.55),36.98,14.55,t=1.75,0.080
+32,Parent’s age,≤33 years,40.66 (±15.09),40.66,15.09,,
+33,Number of children,>3,38.33 (±14.81),38.33,14.81,t=1.58,0.115
+34,Number of children,≤3,40.94 (±15.23),40.94,15.23,,
+35,Child’s age,>8 years,37.11 (±14.26),37.11,14.26,t=1.92,0.055
+36,Child’s age,≤8 years,41.78 (±15.47),41.78,15.47,,
+37,Time since diagnosis,>6 years,35.50 (±14.07),35.50,14.07,t=2.20,0.035
+38,Time since diagnosis,≤6 years,40.92 (±15.16),40.92,15.16,,
+39,Significant social support (>52 out of 84),Yes,34.12 (±13.88),34.12,13.88,t=2.87,0.004
+40,Significant social support (>52 out of 84),No,45.34 (±16.02),45.34,16.02,,
