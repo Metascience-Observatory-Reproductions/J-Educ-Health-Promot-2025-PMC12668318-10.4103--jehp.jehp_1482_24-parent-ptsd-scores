@@ -13,6 +13,10 @@ Maabreh R. S., Rababa M., Al-Za'areer M. S., Elshatarat R. A., Saleh Z. T., Elta
 [doi:10.4103/jehp.jehp_1482_24](https://doi.org/10.4103/jehp.jehp_1482_24) ·
 [Europe PMC](https://europepmc.org/article/PMC/PMC12668318).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table
 
 **Table 2** is captioned "Mean PTSD symptom scores based on the PCL-5 checklist". It has one value column, "Mean (±SD)*", with a footnote: "*The mean value for each item is out of 4". It lists the 20 PCL-5 items, each as `mean (±SD)`, and a last row for the total score, "42.08 (±15.61)" (out of 80). `table2.csv` is the table transcribed from the article; `table1.csv`, `table3.csv` and `table4.csv` are the other three tables.
@@ -180,7 +184,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Financial support and sponsorship; Acknowledgement). "Nil." The Acknowledgement adds: "This study is supported via funding from Prince Sattam Bin Abdulaziz University project number (PSAU/2025/R/1447)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
